@@ -1,4 +1,4 @@
-package week7;
+package problem3;
 import java.util.Scanner;
 
 class Account {

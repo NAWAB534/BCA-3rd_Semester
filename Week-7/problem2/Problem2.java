@@ -1,4 +1,4 @@
-package week7;
+package problem2;
 import java.util.Scanner;
 
 class University {

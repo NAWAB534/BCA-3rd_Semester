@@ -1,4 +1,4 @@
-package week7;
+package problem4and5;
 import java.util.Scanner;
 
 abstract class AbstractAccount {

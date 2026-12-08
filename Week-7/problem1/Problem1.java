@@ -1,4 +1,4 @@
-package week7;
+package problem1;
 import java.util.Scanner;
 
 class Vehicle {

@@ -24,7 +24,7 @@ public class Fruit {
     }
 
     void display() {
-        System.out.println("Color: " + color + ", Taste: " + taste + ", Price: ₹" + price);
+        System.out.println("Color: " + color + ", Taste: " + taste + ", Price: Rs " + price);
     }
 
     public static void main(String[] args) {
